@@ -1,0 +1,1706 @@
+{
+  "split": "train on the northern 60 % of the corridor, test on the southern 40 % (different RSUs)",
+  "horizons_ms": [
+    100,
+    200,
+    300,
+    500
+  ],
+  "noise_dbm": -81.98970004336019,
+  "ai": "candidate-beam scoring, 32 candidates, 4 reported beams per 100 ms step",
+  "params_M": 0.071941,
+  "test": {
+    "free": [
+      {
+        "100ms": {
+          "last_beam": {
+            "acc": 0.6131856619022674,
+            "mean_loss_db": 1.3175934553146362,
+            "p95_loss_db": 7.921875,
+            "outage_pct": 0.04490009728354411,
+            "acc_los": 0.6127158910928426,
+            "acc_nlos": 0.6730769230769231,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6745491281897777,
+            "mean_loss_db": 1.8135550022125244,
+            "p95_loss_db": 11.169530868530273,
+            "outage_pct": 0.553767866497044,
+            "acc_los": 0.6771249717173241,
+            "acc_nlos": 0.34615384615384615,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7741525106637731,
+            "mean_loss_db": 0.6150800585746765,
+            "p95_loss_db": 3.9671874046325684,
+            "outage_pct": 0.014966699094514705,
+            "acc_los": 0.7760012067275058,
+            "acc_nlos": 0.5384615384615384,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9600389134176457,
+            "mean_loss_db": 0.0910339206457138,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.0074833495472573525,
+            "acc_los": 0.96085677652915,
+            "acc_nlos": 0.8557692307692307,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.4210132455287,
+          "optimal_outage_pct": 0.0
+        },
+        "200ms": {
+          "last_beam": {
+            "acc": 0.513432612437327,
+            "mean_loss_db": 1.99281644821167,
+            "p95_loss_db": 10.671875,
+            "outage_pct": 0.05986679637805882,
+            "acc_los": 0.5134625537370843,
+            "acc_nlos": 0.5096153846153846,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6739504602259971,
+            "mean_loss_db": 1.8313710689544678,
+            "p95_loss_db": 11.395312309265137,
+            "outage_pct": 0.553767866497044,
+            "acc_los": 0.6768232898408628,
+            "acc_nlos": 0.3076923076923077,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7384569333233555,
+            "mean_loss_db": 0.8379396796226501,
+            "p95_loss_db": 5.703125,
+            "outage_pct": 0.04490009728354411,
+            "acc_los": 0.7414586318726902,
+            "acc_nlos": 0.3557692307692308,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.946119883259747,
+            "mean_loss_db": 0.12775100767612457,
+            "p95_loss_db": 0.09375,
+            "outage_pct": 0.0,
+            "acc_los": 0.9474319330266234,
+            "acc_nlos": 0.7788461538461539,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 97.51552795031056,
+          "optimal_outage_pct": 0.0
+        },
+        "300ms": {
+          "last_beam": {
+            "acc": 0.42752375963481254,
+            "mean_loss_db": 2.9815924167633057,
+            "p95_loss_db": 16.734375,
+            "outage_pct": 0.21701713687046323,
+            "acc_los": 0.42748321894562186,
+            "acc_nlos": 0.4326923076923077,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6744742946943052,
+            "mean_loss_db": 1.8395352363586426,
+            "p95_loss_db": 11.3984375,
+            "outage_pct": 0.553767866497044,
+            "acc_los": 0.6775020740629006,
+            "acc_nlos": 0.28846153846153844,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7178028885729253,
+            "mean_loss_db": 1.0483025312423706,
+            "p95_loss_db": 7.123437404632568,
+            "outage_pct": 0.05986679637805882,
+            "acc_los": 0.7207934233350931,
+            "acc_nlos": 0.33653846153846156,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9350445259298061,
+            "mean_loss_db": 0.20872056484222412,
+            "p95_loss_db": 0.4375,
+            "outage_pct": 0.0,
+            "acc_los": 0.9369484878195943,
+            "acc_nlos": 0.6923076923076923,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 96.81957644241562,
+          "optimal_outage_pct": 0.0
+        },
+        "500ms": {
+          "last_beam": {
+            "acc": 0.2929731347751253,
+            "mean_loss_db": 4.905706405639648,
+            "p95_loss_db": 24.327342987060547,
+            "outage_pct": 0.4490009728354411,
+            "acc_los": 0.2933856248585866,
+            "acc_nlos": 0.2403846153846154,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6737259597395794,
+            "mean_loss_db": 1.8628185987472534,
+            "p95_loss_db": 11.522656440734863,
+            "outage_pct": 0.5687345655915588,
+            "acc_los": 0.6769741307790934,
+            "acc_nlos": 0.25961538461538464,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.6804609743321111,
+            "mean_loss_db": 1.4428904056549072,
+            "p95_loss_db": 9.279687881469727,
+            "outage_pct": 0.16463369003966175,
+            "acc_los": 0.6833094501847802,
+            "acc_nlos": 0.3173076923076923,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.8887974257277558,
+            "mean_loss_db": 0.4786173105239868,
+            "p95_loss_db": 2.15625,
+            "outage_pct": 0.0,
+            "acc_los": 0.891092842597481,
+            "acc_nlos": 0.5961538461538461,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 92.88333458055827,
+          "optimal_outage_pct": 0.0
+        },
+        "blockage": {
+          "auc": 0.8914515244259038,
+          "event_rate": 0.18491356074810028,
+          "recall": 0.8644273573452044,
+          "precision": 0.4338817894458771
+        }
+      },
+      {
+        "100ms": {
+          "last_beam": {
+            "acc": 0.6131856619022674,
+            "mean_loss_db": 1.3175934553146362,
+            "p95_loss_db": 7.921875,
+            "outage_pct": 0.04490009728354411,
+            "acc_los": 0.6127158910928426,
+            "acc_nlos": 0.6730769230769231,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6745491281897777,
+            "mean_loss_db": 1.8135550022125244,
+            "p95_loss_db": 11.169530868530273,
+            "outage_pct": 0.553767866497044,
+            "acc_los": 0.6771249717173241,
+            "acc_nlos": 0.34615384615384615,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7775948514555114,
+            "mean_loss_db": 0.5919522643089294,
+            "p95_loss_db": 3.828125,
+            "outage_pct": 0.02993339818902941,
+            "acc_los": 0.7793951278376952,
+            "acc_nlos": 0.5480769230769231,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9606375813814263,
+            "mean_loss_db": 0.0842527225613594,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.0,
+            "acc_los": 0.9611584584056113,
+            "acc_nlos": 0.8942307692307693,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.4210132455287,
+          "optimal_outage_pct": 0.0
+        },
+        "200ms": {
+          "last_beam": {
+            "acc": 0.513432612437327,
+            "mean_loss_db": 1.99281644821167,
+            "p95_loss_db": 10.671875,
+            "outage_pct": 0.05986679637805882,
+            "acc_los": 0.5134625537370843,
+            "acc_nlos": 0.5096153846153846,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6739504602259971,
+            "mean_loss_db": 1.8313710689544678,
+            "p95_loss_db": 11.395312309265137,
+            "outage_pct": 0.553767866497044,
+            "acc_los": 0.6768232898408628,
+            "acc_nlos": 0.3076923076923077,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7349397590361446,
+            "mean_loss_db": 0.8301209211349487,
+            "p95_loss_db": 5.623437404632568,
+            "outage_pct": 0.05986679637805882,
+            "acc_los": 0.7373105060713477,
+            "acc_nlos": 0.4326923076923077,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9481403876375065,
+            "mean_loss_db": 0.12757328152656555,
+            "p95_loss_db": 0.03125,
+            "outage_pct": 0.0,
+            "acc_los": 0.9491666038162757,
+            "acc_nlos": 0.8173076923076923,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 97.51552795031056,
+          "optimal_outage_pct": 0.0
+        },
+        "300ms": {
+          "last_beam": {
+            "acc": 0.42752375963481254,
+            "mean_loss_db": 2.9815924167633057,
+            "p95_loss_db": 16.734375,
+            "outage_pct": 0.21701713687046323,
+            "acc_los": 0.42748321894562186,
+            "acc_nlos": 0.4326923076923077,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6744742946943052,
+            "mean_loss_db": 1.8395352363586426,
+            "p95_loss_db": 11.3984375,
+            "outage_pct": 0.553767866497044,
+            "acc_los": 0.6775020740629006,
+            "acc_nlos": 0.28846153846153844,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7184763900321784,
+            "mean_loss_db": 0.9905877709388733,
+            "p95_loss_db": 6.53125,
+            "outage_pct": 0.07483349547257352,
+            "acc_los": 0.7213213666189003,
+            "acc_nlos": 0.3557692307692308,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9387862007034349,
+            "mean_loss_db": 0.20329366624355316,
+            "p95_loss_db": 0.34375,
+            "outage_pct": 0.0,
+            "acc_los": 0.9401915679915529,
+            "acc_nlos": 0.7596153846153846,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 96.81957644241562,
+          "optimal_outage_pct": 0.0
+        },
+        "500ms": {
+          "last_beam": {
+            "acc": 0.2929731347751253,
+            "mean_loss_db": 4.905706405639648,
+            "p95_loss_db": 24.327342987060547,
+            "outage_pct": 0.4490009728354411,
+            "acc_los": 0.2933856248585866,
+            "acc_nlos": 0.2403846153846154,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6737259597395794,
+            "mean_loss_db": 1.8628185987472534,
+            "p95_loss_db": 11.522656440734863,
+            "outage_pct": 0.5687345655915588,
+            "acc_los": 0.6769741307790934,
+            "acc_nlos": 0.25961538461538464,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.6837536481329043,
+            "mean_loss_db": 1.4216530323028564,
+            "p95_loss_db": 9.328125,
+            "outage_pct": 0.127216942303375,
+            "acc_los": 0.6866279508258541,
+            "acc_nlos": 0.3173076923076923,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.89066826311457,
+            "mean_loss_db": 0.4566146731376648,
+            "p95_loss_db": 1.9375,
+            "outage_pct": 0.0,
+            "acc_los": 0.8926766724489026,
+            "acc_nlos": 0.6346153846153846,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 92.88333458055827,
+          "optimal_outage_pct": 0.0
+        },
+        "blockage": {
+          "auc": 0.8922976969868469,
+          "event_rate": 0.18491356074810028,
+          "recall": 0.8595710238769729,
+          "precision": 0.44556325674057007
+        }
+      },
+      {
+        "100ms": {
+          "last_beam": {
+            "acc": 0.6131856619022674,
+            "mean_loss_db": 1.3175934553146362,
+            "p95_loss_db": 7.921875,
+            "outage_pct": 0.04490009728354411,
+            "acc_los": 0.6127158910928426,
+            "acc_nlos": 0.6730769230769231,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6745491281897777,
+            "mean_loss_db": 1.8135550022125244,
+            "p95_loss_db": 11.169530868530273,
+            "outage_pct": 0.553767866497044,
+            "acc_los": 0.6771249717173241,
+            "acc_nlos": 0.34615384615384615,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7730300082316846,
+            "mean_loss_db": 0.6264901757240295,
+            "p95_loss_db": 4.107812404632568,
+            "outage_pct": 0.02993339818902941,
+            "acc_los": 0.7750207406290067,
+            "acc_nlos": 0.5192307692307693,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9578687420489411,
+            "mean_loss_db": 0.08825533092021942,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.0,
+            "acc_los": 0.9585941624556905,
+            "acc_nlos": 0.8653846153846154,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.4210132455287,
+          "optimal_outage_pct": 0.0
+        },
+        "200ms": {
+          "last_beam": {
+            "acc": 0.513432612437327,
+            "mean_loss_db": 1.99281644821167,
+            "p95_loss_db": 10.671875,
+            "outage_pct": 0.05986679637805882,
+            "acc_los": 0.5134625537370843,
+            "acc_nlos": 0.5096153846153846,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6739504602259971,
+            "mean_loss_db": 1.8313710689544678,
+            "p95_loss_db": 11.395312309265137,
+            "outage_pct": 0.553767866497044,
+            "acc_los": 0.6768232898408628,
+            "acc_nlos": 0.3076923076923077,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7363615954501235,
+            "mean_loss_db": 0.8325135707855225,
+            "p95_loss_db": 5.71875,
+            "outage_pct": 0.04490009728354411,
+            "acc_los": 0.7389697563918848,
+            "acc_nlos": 0.40384615384615385,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9458953827733293,
+            "mean_loss_db": 0.12438847124576569,
+            "p95_loss_db": 0.09375,
+            "outage_pct": 0.0,
+            "acc_los": 0.9472056716192775,
+            "acc_nlos": 0.7788461538461539,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 97.51552795031056,
+          "optimal_outage_pct": 0.0
+        },
+        "300ms": {
+          "last_beam": {
+            "acc": 0.42752375963481254,
+            "mean_loss_db": 2.9815924167633057,
+            "p95_loss_db": 16.734375,
+            "outage_pct": 0.21701713687046323,
+            "acc_los": 0.42748321894562186,
+            "acc_nlos": 0.4326923076923077,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6744742946943052,
+            "mean_loss_db": 1.8395352363586426,
+            "p95_loss_db": 11.3984375,
+            "outage_pct": 0.553767866497044,
+            "acc_los": 0.6775020740629006,
+            "acc_nlos": 0.28846153846153844,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7172790541046172,
+            "mean_loss_db": 1.0433610677719116,
+            "p95_loss_db": 7.125,
+            "outage_pct": 0.06735014592531617,
+            "acc_los": 0.7201900595821706,
+            "acc_nlos": 0.34615384615384615,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9344458579660256,
+            "mean_loss_db": 0.20816807448863983,
+            "p95_loss_db": 0.46875,
+            "outage_pct": 0.0,
+            "acc_los": 0.9359680217210951,
+            "acc_nlos": 0.7403846153846154,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 96.81957644241562,
+          "optimal_outage_pct": 0.0
+        },
+        "500ms": {
+          "last_beam": {
+            "acc": 0.2929731347751253,
+            "mean_loss_db": 4.905706405639648,
+            "p95_loss_db": 24.327342987060547,
+            "outage_pct": 0.4490009728354411,
+            "acc_los": 0.2933856248585866,
+            "acc_nlos": 0.2403846153846154,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6737259597395794,
+            "mean_loss_db": 1.8628185987472534,
+            "p95_loss_db": 11.522656440734863,
+            "outage_pct": 0.5687345655915588,
+            "acc_los": 0.6769741307790934,
+            "acc_nlos": 0.25961538461538464,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.6815086432687271,
+            "mean_loss_db": 1.4236806631088257,
+            "p95_loss_db": 9.296875,
+            "outage_pct": 0.1421836413978897,
+            "acc_los": 0.6844407572215099,
+            "acc_nlos": 0.3076923076923077,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.8884232582503929,
+            "mean_loss_db": 0.474683940410614,
+            "p95_loss_db": 2.09375,
+            "outage_pct": 0.014966699094514705,
+            "acc_los": 0.8907157402519044,
+            "acc_nlos": 0.5961538461538461,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 92.88333458055827,
+          "optimal_outage_pct": 0.0
+        },
+        "blockage": {
+          "auc": 0.8930010077976878,
+          "event_rate": 0.18491356074810028,
+          "recall": 0.8607851072440308,
+          "precision": 0.4443283975124359
+        }
+      }
+    ],
+    "trucks25": [
+      {
+        "100ms": {
+          "last_beam": {
+            "acc": 0.6161013790532985,
+            "mean_loss_db": 1.2969993352890015,
+            "p95_loss_db": 7.546875,
+            "outage_pct": 0.07454342154304883,
+            "acc_los": 0.6146665383504957,
+            "acc_nlos": 0.6598240469208211,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6566343645173314,
+            "mean_loss_db": 2.104356527328491,
+            "p95_loss_db": 12.683202743530273,
+            "outage_pct": 0.7081625046589639,
+            "acc_los": 0.6712539697815417,
+            "acc_nlos": 0.21114369501466276,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7695676481550503,
+            "mean_loss_db": 0.6568841934204102,
+            "p95_loss_db": 3.960156202316284,
+            "outage_pct": 0.07454342154304883,
+            "acc_los": 0.7794245019728612,
+            "acc_nlos": 0.46920821114369504,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9606783451360418,
+            "mean_loss_db": 0.0921153575181961,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.0,
+            "acc_los": 0.965450870946011,
+            "acc_nlos": 0.8152492668621701,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.5650391352963,
+          "optimal_outage_pct": 0.0
+        },
+        "200ms": {
+          "last_beam": {
+            "acc": 0.5189153932165487,
+            "mean_loss_db": 1.9357179403305054,
+            "p95_loss_db": 10.3125,
+            "outage_pct": 0.14908684308609765,
+            "acc_los": 0.5189605389797882,
+            "acc_nlos": 0.5175438596491229,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6559821095788296,
+            "mean_loss_db": 2.1283304691314697,
+            "p95_loss_db": 12.800390243530273,
+            "outage_pct": 0.7361162877376071,
+            "acc_los": 0.6712223291626565,
+            "acc_nlos": 0.19298245614035087,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7294073797987327,
+            "mean_loss_db": 0.897994875907898,
+            "p95_loss_db": 5.803906440734863,
+            "outage_pct": 0.12113306000745434,
+            "acc_los": 0.7417709335899904,
+            "acc_nlos": 0.3538011695906433,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9421356690272084,
+            "mean_loss_db": 0.13355101644992828,
+            "p95_loss_db": 0.15625,
+            "outage_pct": 0.0,
+            "acc_los": 0.9504331087584216,
+            "acc_nlos": 0.6900584795321637,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 97.59597465523667,
+          "optimal_outage_pct": 0.0
+        },
+        "300ms": {
+          "last_beam": {
+            "acc": 0.43915393216548637,
+            "mean_loss_db": 2.963857650756836,
+            "p95_loss_db": 16.315235137939453,
+            "outage_pct": 0.2981736861721953,
+            "acc_los": 0.4378669746847627,
+            "acc_nlos": 0.478134110787172,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.655329854640328,
+            "mean_loss_db": 2.137150287628174,
+            "p95_loss_db": 12.846484184265137,
+            "outage_pct": 0.7361162877376071,
+            "acc_los": 0.6709019154875349,
+            "acc_nlos": 0.1836734693877551,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7112374207976147,
+            "mean_loss_db": 1.093916893005371,
+            "p95_loss_db": 7.09375,
+            "outage_pct": 0.12113306000745434,
+            "acc_los": 0.7245163153335259,
+            "acc_nlos": 0.30903790087463556,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9288110324263884,
+            "mean_loss_db": 0.2196972668170929,
+            "p95_loss_db": 0.625,
+            "outage_pct": 0.0,
+            "acc_los": 0.9382038694773318,
+            "acc_nlos": 0.6443148688046647,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 96.61759224748417,
+          "optimal_outage_pct": 0.0
+        },
+        "500ms": {
+          "last_beam": {
+            "acc": 0.2972418934029072,
+            "mean_loss_db": 4.815688610076904,
+            "p95_loss_db": 23.58251953125,
+            "outage_pct": 0.45657845695117405,
+            "acc_los": 0.29662077596996245,
+            "acc_nlos": 0.3159420289855073,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6564480059634737,
+            "mean_loss_db": 2.1628212928771973,
+            "p95_loss_db": 12.956640243530273,
+            "outage_pct": 0.7267983600447261,
+            "acc_los": 0.6724752093963609,
+            "acc_nlos": 0.17391304347826086,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.6690272083488632,
+            "mean_loss_db": 1.5582505464553833,
+            "p95_loss_db": 9.729296684265137,
+            "outage_pct": 0.18635855385762207,
+            "acc_los": 0.6825839992298065,
+            "acc_nlos": 0.2608695652173913,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.8891166604547148,
+            "mean_loss_db": 0.47035396099090576,
+            "p95_loss_db": 2.15625,
+            "outage_pct": 0.0,
+            "acc_los": 0.9003562144988928,
+            "acc_nlos": 0.5507246376811594,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 93.01155423033917,
+          "optimal_outage_pct": 0.0
+        },
+        "blockage": {
+          "auc": 0.9018691672394211,
+          "event_rate": 0.17685426771640778,
+          "recall": 0.8756585879873551,
+          "precision": 0.43428272008895874
+        }
+      },
+      {
+        "100ms": {
+          "last_beam": {
+            "acc": 0.6161013790532985,
+            "mean_loss_db": 1.2969993352890015,
+            "p95_loss_db": 7.546875,
+            "outage_pct": 0.07454342154304883,
+            "acc_los": 0.6146665383504957,
+            "acc_nlos": 0.6598240469208211,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6566343645173314,
+            "mean_loss_db": 2.104356527328491,
+            "p95_loss_db": 12.683202743530273,
+            "outage_pct": 0.7081625046589639,
+            "acc_los": 0.6712539697815417,
+            "acc_nlos": 0.21114369501466276,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7732016399552739,
+            "mean_loss_db": 0.6126000881195068,
+            "p95_loss_db": 3.741406202316284,
+            "outage_pct": 0.06522549385016772,
+            "acc_los": 0.7806755846405543,
+            "acc_nlos": 0.5454545454545454,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9603988073052553,
+            "mean_loss_db": 0.08833504468202591,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.0,
+            "acc_los": 0.9641997882783178,
+            "acc_nlos": 0.844574780058651,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.5650391352963,
+          "optimal_outage_pct": 0.0
+        },
+        "200ms": {
+          "last_beam": {
+            "acc": 0.5189153932165487,
+            "mean_loss_db": 1.9357179403305054,
+            "p95_loss_db": 10.3125,
+            "outage_pct": 0.14908684308609765,
+            "acc_los": 0.5189605389797882,
+            "acc_nlos": 0.5175438596491229,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6559821095788296,
+            "mean_loss_db": 2.1283304691314697,
+            "p95_loss_db": 12.800390243530273,
+            "outage_pct": 0.7361162877376071,
+            "acc_los": 0.6712223291626565,
+            "acc_nlos": 0.19298245614035087,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7281028699217295,
+            "mean_loss_db": 0.8837262988090515,
+            "p95_loss_db": 5.7421875,
+            "outage_pct": 0.10249720462169214,
+            "acc_los": 0.7387872954764196,
+            "acc_nlos": 0.40350877192982454,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9448378680581438,
+            "mean_loss_db": 0.13114173710346222,
+            "p95_loss_db": 0.125,
+            "outage_pct": 0.0,
+            "acc_los": 0.9514918190567854,
+            "acc_nlos": 0.7426900584795322,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 97.59597465523667,
+          "optimal_outage_pct": 0.0
+        },
+        "300ms": {
+          "last_beam": {
+            "acc": 0.43915393216548637,
+            "mean_loss_db": 2.963857650756836,
+            "p95_loss_db": 16.315235137939453,
+            "outage_pct": 0.2981736861721953,
+            "acc_los": 0.4378669746847627,
+            "acc_nlos": 0.478134110787172,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.655329854640328,
+            "mean_loss_db": 2.137150287628174,
+            "p95_loss_db": 12.846484184265137,
+            "outage_pct": 0.7361162877376071,
+            "acc_los": 0.6709019154875349,
+            "acc_nlos": 0.1836734693877551,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7131010063361908,
+            "mean_loss_db": 1.0873478651046753,
+            "p95_loss_db": 6.890625,
+            "outage_pct": 0.16772269847185986,
+            "acc_los": 0.7249975936086245,
+            "acc_nlos": 0.35276967930029157,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9321654863958255,
+            "mean_loss_db": 0.21868275105953217,
+            "p95_loss_db": 0.5625,
+            "outage_pct": 0.0,
+            "acc_los": 0.9402252382327462,
+            "acc_nlos": 0.6880466472303207,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 96.61759224748417,
+          "optimal_outage_pct": 0.0
+        },
+        "500ms": {
+          "last_beam": {
+            "acc": 0.2972418934029072,
+            "mean_loss_db": 4.815688610076904,
+            "p95_loss_db": 23.58251953125,
+            "outage_pct": 0.45657845695117405,
+            "acc_los": 0.29662077596996245,
+            "acc_nlos": 0.3159420289855073,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6564480059634737,
+            "mean_loss_db": 2.1628212928771973,
+            "p95_loss_db": 12.956640243530273,
+            "outage_pct": 0.7267983600447261,
+            "acc_los": 0.6724752093963609,
+            "acc_nlos": 0.17391304347826086,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.6744316064107343,
+            "mean_loss_db": 1.5134605169296265,
+            "p95_loss_db": 9.498437881469727,
+            "outage_pct": 0.16772269847185986,
+            "acc_los": 0.6873977086743044,
+            "acc_nlos": 0.28405797101449276,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.8913529631010063,
+            "mean_loss_db": 0.4604422152042389,
+            "p95_loss_db": 2.09375,
+            "outage_pct": 0.009317927692881103,
+            "acc_los": 0.9018966015211322,
+            "acc_nlos": 0.5739130434782609,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 93.01155423033917,
+          "optimal_outage_pct": 0.0
+        },
+        "blockage": {
+          "auc": 0.9007303184625548,
+          "event_rate": 0.17685426771640778,
+          "recall": 0.8677555321390937,
+          "precision": 0.4416733682155609
+        }
+      },
+      {
+        "100ms": {
+          "last_beam": {
+            "acc": 0.6161013790532985,
+            "mean_loss_db": 1.2969993352890015,
+            "p95_loss_db": 7.546875,
+            "outage_pct": 0.07454342154304883,
+            "acc_los": 0.6146665383504957,
+            "acc_nlos": 0.6598240469208211,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6566343645173314,
+            "mean_loss_db": 2.104356527328491,
+            "p95_loss_db": 12.683202743530273,
+            "outage_pct": 0.7081625046589639,
+            "acc_los": 0.6712539697815417,
+            "acc_nlos": 0.21114369501466276,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7694744688781215,
+            "mean_loss_db": 0.6568073630332947,
+            "p95_loss_db": 3.984375,
+            "outage_pct": 0.08386134923592993,
+            "acc_los": 0.7780771821768838,
+            "acc_nlos": 0.5073313782991202,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9570443533358182,
+            "mean_loss_db": 0.0964885950088501,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.0,
+            "acc_los": 0.9622750457126359,
+            "acc_nlos": 0.7976539589442815,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.5650391352963,
+          "optimal_outage_pct": 0.0
+        },
+        "200ms": {
+          "last_beam": {
+            "acc": 0.5189153932165487,
+            "mean_loss_db": 1.9357179403305054,
+            "p95_loss_db": 10.3125,
+            "outage_pct": 0.14908684308609765,
+            "acc_los": 0.5189605389797882,
+            "acc_nlos": 0.5175438596491229,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6559821095788296,
+            "mean_loss_db": 2.1283304691314697,
+            "p95_loss_db": 12.800390243530273,
+            "outage_pct": 0.7361162877376071,
+            "acc_los": 0.6712223291626565,
+            "acc_nlos": 0.19298245614035087,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7288483041371598,
+            "mean_loss_db": 0.9031174182891846,
+            "p95_loss_db": 5.8125,
+            "outage_pct": 0.13045098770033545,
+            "acc_los": 0.7405197305101059,
+            "acc_nlos": 0.3742690058479532,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9428811032426389,
+            "mean_loss_db": 0.12737388908863068,
+            "p95_loss_db": 0.15625,
+            "outage_pct": 0.0,
+            "acc_los": 0.9509143407122232,
+            "acc_nlos": 0.6988304093567251,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 97.59597465523667,
+          "optimal_outage_pct": 0.0
+        },
+        "300ms": {
+          "last_beam": {
+            "acc": 0.43915393216548637,
+            "mean_loss_db": 2.963857650756836,
+            "p95_loss_db": 16.315235137939453,
+            "outage_pct": 0.2981736861721953,
+            "acc_los": 0.4378669746847627,
+            "acc_nlos": 0.478134110787172,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.655329854640328,
+            "mean_loss_db": 2.137150287628174,
+            "p95_loss_db": 12.846484184265137,
+            "outage_pct": 0.7361162877376071,
+            "acc_los": 0.6709019154875349,
+            "acc_nlos": 0.1836734693877551,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7117033171822587,
+            "mean_loss_db": 1.1394764184951782,
+            "p95_loss_db": 7.171875,
+            "outage_pct": 0.18635855385762207,
+            "acc_los": 0.7248050822985851,
+            "acc_nlos": 0.31486880466472306,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9282519567648155,
+            "mean_loss_db": 0.2278641015291214,
+            "p95_loss_db": 0.65625,
+            "outage_pct": 0.0,
+            "acc_los": 0.9378188468572529,
+            "acc_nlos": 0.6384839650145773,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 96.61759224748417,
+          "optimal_outage_pct": 0.0
+        },
+        "500ms": {
+          "last_beam": {
+            "acc": 0.2972418934029072,
+            "mean_loss_db": 4.815688610076904,
+            "p95_loss_db": 23.58251953125,
+            "outage_pct": 0.45657845695117405,
+            "acc_los": 0.29662077596996245,
+            "acc_nlos": 0.3159420289855073,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6564480059634737,
+            "mean_loss_db": 2.1628212928771973,
+            "p95_loss_db": 12.956640243530273,
+            "outage_pct": 0.7267983600447261,
+            "acc_los": 0.6724752093963609,
+            "acc_nlos": 0.17391304347826086,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.6739657100260902,
+            "mean_loss_db": 1.5608941316604614,
+            "p95_loss_db": 9.752734184265137,
+            "outage_pct": 0.18635855385762207,
+            "acc_los": 0.6874939828631944,
+            "acc_nlos": 0.26666666666666666,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.8863212821468506,
+            "mean_loss_db": 0.4780399799346924,
+            "p95_loss_db": 2.21875,
+            "outage_pct": 0.009317927692881103,
+            "acc_los": 0.8994897467988833,
+            "acc_nlos": 0.48985507246376814,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 93.01155423033917,
+          "optimal_outage_pct": 0.0
+        },
+        "blockage": {
+          "auc": 0.9020470173076387,
+          "event_rate": 0.17685426771640778,
+          "recall": 0.8740779768177028,
+          "precision": 0.44596773386001587
+        }
+      }
+    ],
+    "congested": [
+      {
+        "100ms": {
+          "last_beam": {
+            "acc": 0.8374689108681821,
+            "mean_loss_db": 0.4138781428337097,
+            "p95_loss_db": 2.28125,
+            "outage_pct": 0.11568049048527966,
+            "acc_los": 0.8396422012913927,
+            "acc_nlos": 0.7475490196078431,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6856961073514952,
+            "mean_loss_db": 2.9497146606445312,
+            "p95_loss_db": 21.494531631469727,
+            "outage_pct": 1.7930476025218345,
+            "acc_los": 0.6968781470292045,
+            "acc_nlos": 0.22303921568627452,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.8552837064029152,
+            "mean_loss_db": 0.33918657898902893,
+            "p95_loss_db": 1.625,
+            "outage_pct": 0.12146451500954364,
+            "acc_los": 0.8584207096735975,
+            "acc_nlos": 0.7254901960784313,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9809127190699288,
+            "mean_loss_db": 0.04384886473417282,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.005784024524263983,
+            "acc_los": 0.9822877791600023,
+            "acc_nlos": 0.9240196078431373,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 99.45051767019493,
+          "optimal_outage_pct": 0.0
+        },
+        "200ms": {
+          "last_beam": {
+            "acc": 0.7585169761119788,
+            "mean_loss_db": 0.7526251673698425,
+            "p95_loss_db": 4.618750095367432,
+            "outage_pct": 0.15038463763086357,
+            "acc_los": 0.759831793413883,
+            "acc_nlos": 0.7037037037037037,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6858117878419805,
+            "mean_loss_db": 2.9575862884521484,
+            "p95_loss_db": 21.525781631469727,
+            "outage_pct": 1.8046156515703626,
+            "acc_los": 0.6968727789623312,
+            "acc_nlos": 0.22469135802469137,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.8205795592573313,
+            "mean_loss_db": 0.48819810152053833,
+            "p95_loss_db": 2.7750000953674316,
+            "outage_pct": 0.12146451500954364,
+            "acc_los": 0.8247453210139777,
+            "acc_nlos": 0.6469135802469136,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9710220371334375,
+            "mean_loss_db": 0.07855631411075592,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.005784024524263983,
+            "acc_los": 0.9730514096185738,
+            "acc_nlos": 0.8864197530864197,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.84897911967147,
+          "optimal_outage_pct": 0.0
+        },
+        "300ms": {
+          "last_beam": {
+            "acc": 0.6970327954190526,
+            "mean_loss_db": 1.0535473823547363,
+            "p95_loss_db": 6.234375,
+            "outage_pct": 0.2024408583492394,
+            "acc_los": 0.6980517557884763,
+            "acc_nlos": 0.654228855721393,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6858696280872231,
+            "mean_loss_db": 2.9598031044006348,
+            "p95_loss_db": 21.596874237060547,
+            "outage_pct": 1.8219677251431545,
+            "acc_los": 0.6968081956534612,
+            "acc_nlos": 0.2263681592039801,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.8018971600439586,
+            "mean_loss_db": 0.65855473279953,
+            "p95_loss_db": 3.53125,
+            "outage_pct": 0.24871305454335127,
+            "acc_los": 0.8077219162669509,
+            "acc_nlos": 0.5572139303482587,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9629244027994679,
+            "mean_loss_db": 0.11717592179775238,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.011568049048527967,
+            "acc_los": 0.9651803162195772,
+            "acc_nlos": 0.8681592039800995,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.3631210596333,
+          "optimal_outage_pct": 0.0
+        },
+        "500ms": {
+          "last_beam": {
+            "acc": 0.6268147376944878,
+            "mean_loss_db": 1.4503529071807861,
+            "p95_loss_db": 7.993750095367432,
+            "outage_pct": 0.2602811035918792,
+            "acc_los": 0.6273604451547978,
+            "acc_nlos": 0.6035353535353535,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.685406906125282,
+            "mean_loss_db": 2.9693429470062256,
+            "p95_loss_db": 21.685155868530273,
+            "outage_pct": 1.8451038232402104,
+            "acc_los": 0.6960871366838335,
+            "acc_nlos": 0.2297979797979798,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.7773728960610793,
+            "mean_loss_db": 0.8794164061546326,
+            "p95_loss_db": 4.65625,
+            "outage_pct": 0.3875296431256869,
+            "acc_los": 0.7843485467353342,
+            "acc_nlos": 0.4797979797979798,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9559835733703511,
+            "mean_loss_db": 0.1695864349603653,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.01735207357279195,
+            "acc_los": 0.9590954833362931,
+            "acc_nlos": 0.8232323232323232,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 97.90039909769217,
+          "optimal_outage_pct": 0.0
+        },
+        "blockage": {
+          "auc": 0.8927176142694011,
+          "event_rate": 0.0959569662809372,
+          "recall": 0.8010849909584087,
+          "precision": 0.3338357210159302
+        }
+      },
+      {
+        "100ms": {
+          "last_beam": {
+            "acc": 0.8374689108681821,
+            "mean_loss_db": 0.4138781428337097,
+            "p95_loss_db": 2.28125,
+            "outage_pct": 0.11568049048527966,
+            "acc_los": 0.8396422012913927,
+            "acc_nlos": 0.7475490196078431,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6856961073514952,
+            "mean_loss_db": 2.9497146606445312,
+            "p95_loss_db": 21.494531631469727,
+            "outage_pct": 1.7930476025218345,
+            "acc_los": 0.6968781470292045,
+            "acc_nlos": 0.22303921568627452,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.8560356295910695,
+            "mean_loss_db": 0.32924211025238037,
+            "p95_loss_db": 1.6875,
+            "outage_pct": 0.10989646596101567,
+            "acc_los": 0.8586576624607547,
+            "acc_nlos": 0.7475490196078431,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9809127190699288,
+            "mean_loss_db": 0.04539722204208374,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.005784024524263983,
+            "acc_los": 0.9821693027664238,
+            "acc_nlos": 0.928921568627451,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 99.45051767019493,
+          "optimal_outage_pct": 0.0
+        },
+        "200ms": {
+          "last_beam": {
+            "acc": 0.7585169761119788,
+            "mean_loss_db": 0.7526251673698425,
+            "p95_loss_db": 4.618750095367432,
+            "outage_pct": 0.15038463763086357,
+            "acc_los": 0.759831793413883,
+            "acc_nlos": 0.7037037037037037,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6858117878419805,
+            "mean_loss_db": 2.9575862884521484,
+            "p95_loss_db": 21.525781631469727,
+            "outage_pct": 1.8046156515703626,
+            "acc_los": 0.6968727789623312,
+            "acc_nlos": 0.22469135802469137,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.8198854763144195,
+            "mean_loss_db": 0.5006236433982849,
+            "p95_loss_db": 2.84375,
+            "outage_pct": 0.1388165885823356,
+            "acc_los": 0.8236199952617863,
+            "acc_nlos": 0.6641975308641975,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9699809127190699,
+            "mean_loss_db": 0.08584170043468475,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.005784024524263983,
+            "acc_los": 0.9719853115375503,
+            "acc_nlos": 0.8864197530864197,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.84897911967147,
+          "optimal_outage_pct": 0.0
+        },
+        "300ms": {
+          "last_beam": {
+            "acc": 0.6970327954190526,
+            "mean_loss_db": 1.0535473823547363,
+            "p95_loss_db": 6.234375,
+            "outage_pct": 0.2024408583492394,
+            "acc_los": 0.6980517557884763,
+            "acc_nlos": 0.654228855721393,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6858696280872231,
+            "mean_loss_db": 2.9598031044006348,
+            "p95_loss_db": 21.596874237060547,
+            "outage_pct": 1.8219677251431545,
+            "acc_los": 0.6968081956534612,
+            "acc_nlos": 0.2263681592039801,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.8009717161200763,
+            "mean_loss_db": 0.661255419254303,
+            "p95_loss_db": 3.53125,
+            "outage_pct": 0.2602811035918792,
+            "acc_los": 0.806774441878368,
+            "acc_nlos": 0.5572139303482587,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9629822430447105,
+            "mean_loss_db": 0.12104376405477524,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.011568049048527967,
+            "acc_los": 0.9654764019660094,
+            "acc_nlos": 0.8582089552238806,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.3631210596333,
+          "optimal_outage_pct": 0.0
+        },
+        "500ms": {
+          "last_beam": {
+            "acc": 0.6268147376944878,
+            "mean_loss_db": 1.4503529071807861,
+            "p95_loss_db": 7.993750095367432,
+            "outage_pct": 0.2602811035918792,
+            "acc_los": 0.6273604451547978,
+            "acc_nlos": 0.6035353535353535,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.685406906125282,
+            "mean_loss_db": 2.9693429470062256,
+            "p95_loss_db": 21.685155868530273,
+            "outage_pct": 1.8451038232402104,
+            "acc_los": 0.6960871366838335,
+            "acc_nlos": 0.2297979797979798,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.77453872404419,
+            "mean_loss_db": 0.8968413472175598,
+            "p95_loss_db": 4.875,
+            "outage_pct": 0.4048817166984788,
+            "acc_los": 0.7804416030308412,
+            "acc_nlos": 0.5227272727272727,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9547689282202556,
+            "mean_loss_db": 0.17527587711811066,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.011568049048527967,
+            "acc_los": 0.9580891493518026,
+            "acc_nlos": 0.8131313131313131,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 97.90039909769217,
+          "optimal_outage_pct": 0.0
+        },
+        "blockage": {
+          "auc": 0.8854891618527763,
+          "event_rate": 0.0959569662809372,
+          "recall": 0.7956600361663653,
+          "precision": 0.32770606875419617
+        }
+      },
+      {
+        "100ms": {
+          "last_beam": {
+            "acc": 0.8374689108681821,
+            "mean_loss_db": 0.4138781428337097,
+            "p95_loss_db": 2.28125,
+            "outage_pct": 0.11568049048527966,
+            "acc_los": 0.8396422012913927,
+            "acc_nlos": 0.7475490196078431,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6856961073514952,
+            "mean_loss_db": 2.9497146606445312,
+            "p95_loss_db": 21.494531631469727,
+            "outage_pct": 1.7930476025218345,
+            "acc_los": 0.6968781470292045,
+            "acc_nlos": 0.22303921568627452,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.8577708369483487,
+            "mean_loss_db": 0.33288270235061646,
+            "p95_loss_db": 1.65625,
+            "outage_pct": 0.11568049048527966,
+            "acc_los": 0.8604348083644334,
+            "acc_nlos": 0.7475490196078431,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9796402336745907,
+            "mean_loss_db": 0.04940615966916084,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.005784024524263983,
+            "acc_los": 0.9809253006338488,
+            "acc_nlos": 0.9264705882352942,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 99.45051767019493,
+          "optimal_outage_pct": 0.0
+        },
+        "200ms": {
+          "last_beam": {
+            "acc": 0.7585169761119788,
+            "mean_loss_db": 0.7526251673698425,
+            "p95_loss_db": 4.618750095367432,
+            "outage_pct": 0.15038463763086357,
+            "acc_los": 0.759831793413883,
+            "acc_nlos": 0.7037037037037037,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6858117878419805,
+            "mean_loss_db": 2.9575862884521484,
+            "p95_loss_db": 21.525781631469727,
+            "outage_pct": 1.8046156515703626,
+            "acc_los": 0.6968727789623312,
+            "acc_nlos": 0.22469135802469137,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.8238186129909191,
+            "mean_loss_db": 0.49213293194770813,
+            "p95_loss_db": 2.71875,
+            "outage_pct": 0.15616866215512754,
+            "acc_los": 0.826166785122009,
+            "acc_nlos": 0.725925925925926,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.970617155416739,
+            "mean_loss_db": 0.08117084950208664,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.005784024524263983,
+            "acc_los": 0.9728144989339019,
+            "acc_nlos": 0.8790123456790123,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.84897911967147,
+          "optimal_outage_pct": 0.0
+        },
+        "300ms": {
+          "last_beam": {
+            "acc": 0.6970327954190526,
+            "mean_loss_db": 1.0535473823547363,
+            "p95_loss_db": 6.234375,
+            "outage_pct": 0.2024408583492394,
+            "acc_los": 0.6980517557884763,
+            "acc_nlos": 0.654228855721393,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.6858696280872231,
+            "mean_loss_db": 2.9598031044006348,
+            "p95_loss_db": 21.596874237060547,
+            "outage_pct": 1.8219677251431545,
+            "acc_los": 0.6968081956534612,
+            "acc_nlos": 0.2263681592039801,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.8038058881369657,
+            "mean_loss_db": 0.6839784979820251,
+            "p95_loss_db": 3.5250000953674316,
+            "outage_pct": 0.2949852507374631,
+            "acc_los": 0.8076034819683781,
+            "acc_nlos": 0.6442786069651741,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9621724796113136,
+            "mean_loss_db": 0.1225193664431572,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.01735207357279195,
+            "acc_los": 0.9647657961745721,
+            "acc_nlos": 0.8532338308457711,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 98.3631210596333,
+          "optimal_outage_pct": 0.0
+        },
+        "500ms": {
+          "last_beam": {
+            "acc": 0.6268147376944878,
+            "mean_loss_db": 1.4503529071807861,
+            "p95_loss_db": 7.993750095367432,
+            "outage_pct": 0.2602811035918792,
+            "acc_los": 0.6273604451547978,
+            "acc_nlos": 0.6035353535353535,
+            "beams_measured_per_decision": 1
+          },
+          "geometric": {
+            "acc": 0.685406906125282,
+            "mean_loss_db": 2.9693429470062256,
+            "p95_loss_db": 21.685155868530273,
+            "outage_pct": 1.8451038232402104,
+            "acc_los": 0.6960871366838335,
+            "acc_nlos": 0.2297979797979798,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top1": {
+            "acc": 0.772919197177396,
+            "mean_loss_db": 0.9228152632713318,
+            "p95_loss_db": 4.90625,
+            "outage_pct": 0.4395858638440627,
+            "acc_los": 0.7787841117622684,
+            "acc_nlos": 0.5227272727272727,
+            "beams_measured_per_decision": 1
+          },
+          "ai_top3": {
+            "acc": 0.9536121233154029,
+            "mean_loss_db": 0.18399713933467865,
+            "p95_loss_db": 0.0,
+            "outage_pct": 0.011568049048527967,
+            "acc_los": 0.9567276386669035,
+            "acc_nlos": 0.8207070707070707,
+            "beams_measured_per_decision": 3
+          },
+          "candidate_set_contains_best_pct": 97.90039909769217,
+          "optimal_outage_pct": 0.0
+        },
+        "blockage": {
+          "auc": 0.8871729147938483,
+          "event_rate": 0.0959569662809372,
+          "recall": 0.8034960819770947,
+          "precision": 0.3316745460033417
+        }
+      }
+    ]
+  },
+  "generalisation_free_to_trucks25": {
+    "100ms": {
+      "last_beam": {
+        "acc": 0.6161013790532985,
+        "mean_loss_db": 1.2969993352890015,
+        "p95_loss_db": 7.546875,
+        "outage_pct": 0.07454342154304883,
+        "acc_los": 0.6146665383504957,
+        "acc_nlos": 0.6598240469208211,
+        "beams_measured_per_decision": 1
+      },
+      "geometric": {
+        "acc": 0.6566343645173314,
+        "mean_loss_db": 2.104356527328491,
+        "p95_loss_db": 12.683202743530273,
+        "outage_pct": 0.7081625046589639,
+        "acc_los": 0.6712539697815417,
+        "acc_nlos": 0.21114369501466276,
+        "beams_measured_per_decision": 1
+      },
+      "ai_top1": {
+        "acc": 0.7574543421543048,
+        "mean_loss_db": 0.6847694516181946,
+        "p95_loss_db": 4.171875,
+        "outage_pct": 0.08386134923592993,
+        "acc_los": 0.7642190357039746,
+        "acc_nlos": 0.5513196480938416,
+        "beams_measured_per_decision": 1
+      },
+      "ai_top3": {
+        "acc": 0.9555534849049572,
+        "mean_loss_db": 0.10035663098096848,
+        "p95_loss_db": 0.0,
+        "outage_pct": 0.0,
+        "acc_los": 0.9601578288903859,
+        "acc_nlos": 0.8152492668621701,
+        "beams_measured_per_decision": 3
+      },
+      "candidate_set_contains_best_pct": 98.5650391352963,
+      "optimal_outage_pct": 0.0
+    },
+    "200ms": {
+      "last_beam": {
+        "acc": 0.5189153932165487,
+        "mean_loss_db": 1.9357179403305054,
+        "p95_loss_db": 10.3125,
+        "outage_pct": 0.14908684308609765,
+        "acc_los": 0.5189605389797882,
+        "acc_nlos": 0.5175438596491229,
+        "beams_measured_per_decision": 1
+      },
+      "geometric": {
+        "acc": 0.6559821095788296,
+        "mean_loss_db": 2.1283304691314697,
+        "p95_loss_db": 12.800390243530273,
+        "outage_pct": 0.7361162877376071,
+        "acc_los": 0.6712223291626565,
+        "acc_nlos": 0.19298245614035087,
+        "beams_measured_per_decision": 1
+      },
+      "ai_top1": {
+        "acc": 0.7261461051062243,
+        "mean_loss_db": 0.902264416217804,
+        "p95_loss_db": 5.819531440734863,
+        "outage_pct": 0.12113306000745434,
+        "acc_los": 0.7370548604427334,
+        "acc_nlos": 0.39473684210526316,
+        "beams_measured_per_decision": 1
+      },
+      "ai_top3": {
+        "acc": 0.9371971673499814,
+        "mean_loss_db": 0.13936489820480347,
+        "p95_loss_db": 0.25,
+        "outage_pct": 0.0,
+        "acc_los": 0.9455245428296439,
+        "acc_nlos": 0.6842105263157895,
+        "beams_measured_per_decision": 3
+      },
+      "candidate_set_contains_best_pct": 97.59597465523667,
+      "optimal_outage_pct": 0.0
+    },
+    "300ms": {
+      "last_beam": {
+        "acc": 0.43915393216548637,
+        "mean_loss_db": 2.963857650756836,
+        "p95_loss_db": 16.315235137939453,
+        "outage_pct": 0.2981736861721953,
+        "acc_los": 0.4378669746847627,
+        "acc_nlos": 0.478134110787172,
+        "beams_measured_per_decision": 1
+      },
+      "geometric": {
+        "acc": 0.655329854640328,
+        "mean_loss_db": 2.137150287628174,
+        "p95_loss_db": 12.846484184265137,
+        "outage_pct": 0.7361162877376071,
+        "acc_los": 0.6709019154875349,
+        "acc_nlos": 0.1836734693877551,
+        "beams_measured_per_decision": 1
+      },
+      "ai_top1": {
+        "acc": 0.7042489750279538,
+        "mean_loss_db": 1.1739940643310547,
+        "p95_loss_db": 7.171875,
+        "outage_pct": 0.18635855385762207,
+        "acc_los": 0.7167196072769275,
+        "acc_nlos": 0.32653061224489793,
+        "beams_measured_per_decision": 1
+      },
+      "ai_top3": {
+        "acc": 0.9238725307491614,
+        "mean_loss_db": 0.22802625596523285,
+        "p95_loss_db": 0.75,
+        "outage_pct": 0.0,
+        "acc_los": 0.9329098084512465,
+        "acc_nlos": 0.6501457725947521,
+        "beams_measured_per_decision": 3
+      },
+      "candidate_set_contains_best_pct": 96.61759224748417,
+      "optimal_outage_pct": 0.0
+    },
+    "500ms": {
+      "last_beam": {
+        "acc": 0.2972418934029072,
+        "mean_loss_db": 4.815688610076904,
+        "p95_loss_db": 23.58251953125,
+        "outage_pct": 0.45657845695117405,
+        "acc_los": 0.29662077596996245,
+        "acc_nlos": 0.3159420289855073,
+        "beams_measured_per_decision": 1
+      },
+      "geometric": {
+        "acc": 0.6564480059634737,
+        "mean_loss_db": 2.1628212928771973,
+        "p95_loss_db": 12.956640243530273,
+        "outage_pct": 0.7267983600447261,
+        "acc_los": 0.6724752093963609,
+        "acc_nlos": 0.17391304347826086,
+        "beams_measured_per_decision": 1
+      },
+      "ai_top1": {
+        "acc": 0.6571002609019754,
+        "mean_loss_db": 1.5374263525009155,
+        "p95_loss_db": 9.46875,
+        "outage_pct": 0.16772269847185986,
+        "acc_los": 0.6695869837296621,
+        "acc_nlos": 0.2811594202898551,
+        "beams_measured_per_decision": 1
+      },
+      "ai_top3": {
+        "acc": 0.8842713380544167,
+        "mean_loss_db": 0.5021752715110779,
+        "p95_loss_db": 2.4375,
+        "outage_pct": 0.0,
+        "acc_los": 0.8948685857321652,
+        "acc_nlos": 0.5652173913043478,
+        "beams_measured_per_decision": 3
+      },
+      "candidate_set_contains_best_pct": 93.01155423033917,
+      "optimal_outage_pct": 0.0
+    },
+    "blockage": {
+      "auc": 0.8837437284292678,
+      "event_rate": 0.17685426771640778,
+      "recall": 0.8166491043203372,
+      "precision": 0.4675716459751129
+    }
+  },
+  "latency_ms_pytorch": {
+    "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "1": 3.021182999946177,
+    "64": 2.028022001031786,
+    "512": 3.4687360003590584
+  }
+}

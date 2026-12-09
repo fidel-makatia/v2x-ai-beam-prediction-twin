@@ -1,0 +1,23 @@
+{
+  "area": "I-5 through downtown San Diego (approx. Little Italy to Barrio Logan)",
+  "crs": "EPSG:32611",
+  "origin_utm": [
+    486170.74749147467,
+    3619764.1132225404
+  ],
+  "corridor_m": {
+    "nb": 1600.0000000001976,
+    "sb": 1599.9999999999527
+  },
+  "num_buildings": 442,
+  "num_triangles": 6996,
+  "overpass_decks": 12,
+  "height_sources": {
+    "default": 410,
+    "osm_levels": 32
+  },
+  "rsu_sites": 5,
+  "data": [
+    "(c) OpenStreetMap contributors, ODbL"
+  ]
+}

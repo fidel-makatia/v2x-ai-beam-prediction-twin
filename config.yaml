@@ -1,0 +1,67 @@
+# P4: AI beam and blockage prediction for connected vehicles on I-5 through downtown San Diego. SIMULATION ONLY.
+seed: 21
+
+area:
+  name: "I-5 through downtown San Diego (approx. Little Italy to Barrio Logan)"
+  bbox: [-117.175, 32.698, -117.135, 32.734]     # lon_min, lat_min, lon_max, lat_max (download box)
+  focus_latlon: [32.7155, -117.1545]             # corridor window is centred on the I-5 point closest to this
+  corridor_length_m: 1600
+  building_buffer_m: 230                         # buildings within this distance of the freeway are kept
+  level_height_m: 3.5
+  default_building_height_m: 12.0
+  min_building_height_m: 4.0
+  overpass_deck_z_m: 7.0                         # bridges over I-5: deck bottom height (approximate)
+  overpass_deck_thickness_m: 1.2
+
+scene:
+  dir: "02_scene/sd"
+  building_material: "concrete"
+  ground_material: "concrete"
+  vehicle_material: "metal"
+
+rsu:
+  spacing_m: 300
+  side_offset_m: 16          # from the corridor centre line, alternating sides
+  height_m: 9.0
+  sector_toe_in_deg: 12      # sectors face along the road, turned slightly toward it
+  downtilt_deg: 6
+
+radio:
+  frequency_hz: 28.0e+9
+  bandwidth_hz: 200.0e+6
+  num_subcarriers: 32
+  tx_power_dbm: 30.0
+  noise_figure_db: 9.0
+  array: {rows: 8, cols: 8, pattern: "tr38901"}
+  codebook: {n_az: 16, az_max_deg: 60, n_el: 4, el_lo_deg: -20, el_hi_deg: 5}
+
+traffic:
+  lanes_per_direction: 4
+  speed_limit_mps: 29.0
+  warmup_s: 60
+  duration_s: 90
+  step_s: 0.1
+  connected_fraction: 0.35     # share of cars that are receivers
+  max_receivers: 48
+  scenarios:
+    free:      {flow_vph_per_dir: 3600, truck_share: 0.10, speed_factor: 1.0}
+    trucks25:  {flow_vph_per_dir: 3600, truck_share: 0.25, speed_factor: 1.0}
+    congested: {flow_vph_per_dir: 6400, truck_share: 0.10, speed_factor: 0.30}
+  vehicles:
+    car:   {length: 4.6, width: 1.85, height: 1.5}
+    van:   {length: 5.9, width: 2.0, height: 2.4}
+    truck: {length: 12.0, width: 2.55, height: 4.0}
+  mix_non_truck: {car: 0.85, van: 0.15}
+
+ray_tracing:
+  max_depth: 3
+  samples_per_src: 200000
+  diffraction: true
+  refraction: false
+
+prediction:
+  history_steps: 12            # 1.2 s of history
+  horizons_s: [0.1, 0.2, 0.3, 0.5]
+  blockage_drop_db: 10
+  blockage_window_s: 0.3
+  train_fraction_north: 0.6    # split by road segment: northern 60 % train, southern 40 % test

@@ -1,0 +1,13 @@
+<routes>
+  <vType id="car" vClass="passenger" length="4.6" width="1.85" maxSpeed="36" speedFactor="0.3" speedDev="0.1"/>
+  <vType id="van" vClass="delivery" length="5.9" width="2.0" maxSpeed="33" speedFactor="0.3" speedDev="0.1"/>
+  <vType id="truck" vClass="truck" length="12.0" width="2.55" maxSpeed="27" speedFactor="0.3" speedDev="0.05" accel="1.0" decel="3.5"/>
+  <route id="r_nb" edges="nb"/>
+  <flow id="nb_truck" type="truck" route="r_nb" begin="0" end="150" vehsPerHour="640" departLane="random" departSpeed="desired"/>
+  <flow id="nb_car" type="car" route="r_nb" begin="0" end="150" vehsPerHour="4896" departLane="random" departSpeed="desired"/>
+  <flow id="nb_van" type="van" route="r_nb" begin="0" end="150" vehsPerHour="864" departLane="random" departSpeed="desired"/>
+  <route id="r_sb" edges="sb"/>
+  <flow id="sb_truck" type="truck" route="r_sb" begin="0" end="150" vehsPerHour="640" departLane="random" departSpeed="desired"/>
+  <flow id="sb_car" type="car" route="r_sb" begin="0" end="150" vehsPerHour="4896" departLane="random" departSpeed="desired"/>
+  <flow id="sb_van" type="van" route="r_sb" begin="0" end="150" vehsPerHour="864" departLane="random" departSpeed="desired"/>
+</routes>
